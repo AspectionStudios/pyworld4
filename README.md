@@ -21,7 +21,14 @@ The next generation of the model (**Zigworld**) will solve this by implementing 
 
 ## Running the Model
 
-PyWorld4 requires Python 3.8+ and standard scientific libraries (`numpy`, `scipy`, `matplotlib`). 
+PyWorld4 requires Python 3.8+ and standard scientific libraries (`numpy`, `scipy`, `pandas`, `matplotlib`).
+
+Install dependencies:
+
+```bash
+pip install -r requirements.txt
+# or: pip install -e .
+```
 
 To generate the full ensemble and the final Markdown report:
 

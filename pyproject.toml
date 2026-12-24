@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pyworld4"
+version = "0.4.0"
+description = "Calibration, data-assimilation, and uncertainty-quantification harness around World3-03 (PyWorld3-03)"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.8"
+authors = [
+    { name = "AspectionStudios" },
+]
+dependencies = [
+    "numpy>=1.21",
+    "scipy>=1.7",
+    "pandas>=1.3",
+    "matplotlib>=3.5",
+]
+
+[project.urls]
+Homepage = "https://github.com/AspectionStudios/pyworld4"
+Repository = "https://github.com/AspectionStudios/pyworld4"
+
+[tool.setuptools]
+py-modules = [
+    "calibrate",
+    "calibrate_forecast",
+    "calibrate_v4",
+    "ensemble",
+    "ensemble_v4",
+    "fetch_data",
+    "model",
+    "option1_assimilate",
+    "report",
+    "targets",
+    "widen_v4",
+]
